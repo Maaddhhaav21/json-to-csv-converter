@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Madhav",
+    "age": 21,
+    "city": "Belgaum",
+    "profession": "Student"
+  },
+  {
+    "id": 2,
+    "name": "Arjun",
+    "age": 22,
+    "city": "Bangalore",
+    "profession": "Developer"
+  },
+  {
+    "id": 3,
+    "name": "Sneha",
+    "age": 20,
+    "city": "Mumbai",
+    "profession": "Data Analyst"
+  },
+  {
+    "id": 4,
+    "name": "Priya",
+    "age": 23,
+    "city": "Hyderabad",
+    "profession": "ML Engineer"
+  },
+  {
+    "id": 5,
+    "name": "Rahul",
+    "age": 24,
+    "city": "Delhi",
+    "profession": "Backend Developer"
+  }
+]
